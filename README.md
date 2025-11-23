@@ -1,0 +1,6 @@
+this demo was very fun. as you can see ive made music in the past and always dreamed of building a website like this one. of course i would make it a little more extensive but i already found muyself getting lost in the project and spending alot 
+of time on it. anyway this event center is for MariMusic a studio and event center. the homepage includes a navigation bar with a logo and links to each of the 4 pages. te logo works as a home link as well
+the body is a description I used from online to describe the website. and a footer with copyright info and logos. services tab tells bout what services we offer at Marimusic and how to bundle them. i spent alot of time de
+designing the cards so i didnt actually put any effort into making real prices but theyre there to show i knew how to add and style them. the booking page includes a calender for checking booking dates to see availble times 
+and a contact form. i didnt make it submitable or the any real links from the calendar but i liked the design and idea of it. it was great practice and fun. last a gallery i didnt fill in the discriptions for the pictures 
+as my focus for this page was just layout. all pages are linked together. and i added a few media queries to make it mobile responsive for cell phones 
